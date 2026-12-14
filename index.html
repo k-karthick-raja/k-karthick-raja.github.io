@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <meta name="description" content="Karthick Raja K — Senior Flutter Developer based in Chennai. Flutter, Dart, BLoC, Cubit, Clean Architecture, fintech and app security." />
+<link rel="canonical" href="https://k-karthick-raja.github.io/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Karthick Raja K — Senior Flutter Developer" />
+<meta property="og:description" content="Karthick Raja K — Senior Flutter Developer based in Chennai. Flutter, Dart, BLoC, Cubit, Clean Architecture, fintech and app security." />
+<meta property="og:url" content="https://k-karthick-raja.github.io/" />
+<meta property="og:site_name" content="Karthick Raja K" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Karthick Raja K — Senior Flutter Developer" />
+<meta name="twitter:description" content="Karthick Raja K — Senior Flutter Developer based in Chennai. Flutter, Dart, BLoC, Cubit, Clean Architecture, fintech and app security." />
 <link rel="icon" href="data:," />
 <title>Karthick Raja K — Senior Flutter Developer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -186,6 +195,11 @@
   .info-box p{margin:0 0 8px}
   .info-box ul{margin:0; padding-left:18px}
   .info-box li{margin-bottom:6px}
+  .post-item h3 a{text-decoration:none}
+  .post-item h3 a:hover{color:var(--accent)}
+  .post-meta{font-family:"IBM Plex Mono",monospace; font-size:12.5px; color:var(--muted-2); margin:0 0 8px}
+  .post-more{color:var(--accent); font-weight:700; text-decoration:none}
+  .post-more:hover{text-decoration:underline}
   /* Contact */
   .contact{background:var(--ink); color:var(--bg); border-radius:22px; padding:32px 28px; display:grid; grid-template-columns:1.2fr .8fr; gap:24px; align-items:center}
   @media (max-width:760px){ .contact{grid-template-columns:1fr} }
@@ -474,10 +488,11 @@
       <h2>Writing</h2>
       <p>Notes on Flutter, architecture and building in public — published here on this site.</p>
     </div>
-    <div class="info-box">
-      <h3>First post in progress</h3>
-      <p>I'm writing the first post now — building the AI Finance Coach in Flutter, the architecture and the first working screens. It will be published here on this site.</p>
-      <p style="margin:0">More posts will follow on Flutter development, Clean Architecture, state management and lessons from building the app.</p>
+    <div class="info-box post-item">
+      <p class="post-meta"><time datetime="2026-12-14">14 December 2026</time> · Flutter · Clean Architecture · Cubit</p>
+      <h3><a href="blog/building-ai-finance-coach-flutter.html">Building an AI Finance Coach in Flutter — architecture &amp; first steps</a></h3>
+      <p>Why I put architecture before screens in a small Flutter money app — Clean Architecture, Cubit, demo data on purpose, and testing state instead of pixels.</p>
+      <p style="margin:0"><a class="post-more" href="blog/building-ai-finance-coach-flutter.html">Read the post →</a></p>
     </div>
   </section>
 
