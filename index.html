@@ -178,7 +178,7 @@
   .shots-wrap{background:var(--bg-2); border-left:1px solid var(--line); padding:28px 22px; display:flex; flex-direction:column; justify-content:center}
   @media (max-width:860px){ .shots-wrap{border-left:0; border-top:1px solid var(--line)} }
   .shots-label{font-family:"IBM Plex Mono",monospace; font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--muted-2); font-weight:600; margin:0 0 14px}
-  .shots{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+  .shots{display:grid; grid-template-columns:repeat(2,1fr); gap:12px}
   .shot{margin:0}
   .shot-media{position:relative; aspect-ratio:460/847; border:1px solid var(--line-strong); border-radius:18px; overflow:hidden; background:#ffffff}
   .shot-media img{position:absolute; inset:0; width:100%; height:100%; object-fit:contain; display:block}
@@ -291,7 +291,7 @@
         <p>Between product roles, I worked as an <strong>Android malware analyst</strong>, reviewing apps at volume for spyware, toll fraud and maskware. That security grounding still shapes how I build: careful with permissions, data and edge cases.</p>
       </div>
       <div>
-        <p>Outside day-to-day product work, I'm building the <strong>AI Finance Coach</strong> in public on GitHub — a personal-finance app on demo data, with a home dashboard, a transactions list with filters and a spending-insights screen working today, and low-balance alerts next.</p>
+        <p>Outside day-to-day product work, I'm building the <strong>AI Finance Coach</strong> in public on GitHub — a personal-finance app on demo data, with a home dashboard, a transactions list with filters, a spending-insights screen and low-balance alerts working today.</p>
         <p>I'm also levelling up in <strong>Python, data structures &amp; algorithms, and machine learning</strong> — the foundations behind the coaching features I want the app to grow into.</p>
       </div>
     </div>
@@ -439,11 +439,11 @@
           <li>Home dashboard <span>— total balance, monthly spending, upcoming bills and recent transactions at a glance</span></li>
           <li>Transactions with filters <span>— the full list, filterable by category, with totals that update per filter</span></li>
           <li>Spending insights <span>— category breakdown with amounts, shares and proportional bars</span></li>
+          <li>Low-balance alerts <span>— rule-based checks on upcoming bills, buffer and spending pace, each with the figures and the action to take</span></li>
           <li>Clean Architecture + Cubit <span>— features kept separate and testable, with unit and widget tests over the state layer and screens</span></li>
         </ul>
         <p style="margin:0 0 6px; font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)">Next up</p>
         <ul class="feat">
-          <li>Low-balance alerts <span>— rule-based warnings before a balance runs low, with the figures behind each alert</span></li>
           <li>EMI &amp; bill planner <span>— upcoming outgo, planned ahead</span></li>
         </ul>
         <div class="actions" style="margin-bottom:0">
@@ -474,6 +474,13 @@
               <img src="images/coach-insights.png" alt="AI Finance Coach spending insights screen with category breakdown bars on demo data" loading="lazy" onerror="this.remove()">
             </div>
             <figcaption>Spending insights</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot-media">
+              <span class="shot-slot">Screenshot<code>images/coach-alerts.png</code></span>
+              <img src="images/coach-alerts.png" alt="AI Finance Coach low-balance alerts screen showing bills due against the spending balance on demo data" loading="lazy" onerror="this.remove()">
+            </div>
+            <figcaption>Low-balance alerts</figcaption>
           </figure>
         </div>
         <p class="shots-note">Demo data only — no real bank connections.</p>
