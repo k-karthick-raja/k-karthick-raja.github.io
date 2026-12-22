@@ -291,7 +291,7 @@
         <p>Between product roles, I worked as an <strong>Android malware analyst</strong>, reviewing apps at volume for spyware, toll fraud and maskware. That security grounding still shapes how I build: careful with permissions, data and edge cases.</p>
       </div>
       <div>
-        <p>Outside day-to-day product work, I'm building the <strong>AI Finance Coach</strong> in public on GitHub — a personal-finance app on demo data, with a home dashboard, a transactions list with filters, a spending-insights screen, low-balance alerts and an EMI &amp; bill planner working today.</p>
+        <p>Outside day-to-day product work, I'm building the <strong>AI Finance Coach</strong> in public on GitHub — a personal-finance app on demo data, with a home dashboard, a transactions list with filters, a spending-insights screen, low-balance alerts, an EMI &amp; bill planner and rule-based coach tips working today.</p>
         <p>I'm also levelling up in <strong>Python, data structures &amp; algorithms, and machine learning</strong> — the foundations behind the coaching features I want the app to grow into.</p>
       </div>
     </div>
@@ -441,11 +441,12 @@
           <li>Spending insights <span>— category breakdown with amounts, shares and proportional bars</span></li>
           <li>Low-balance alerts <span>— rule-based checks on upcoming bills, buffer and spending pace, each with the figures and the action to take</span></li>
           <li>EMI &amp; bill planner <span>— sliders for amount, rate and tenure with the monthly EMI updating live, a warning when it crosses 40% of salary, and a check on whether upcoming bills are covered</span></li>
+          <li>Coach tips <span>— up to three rule-based suggestions, each with the exact figures behind it and one clear action to take</span></li>
           <li>Clean Architecture + Cubit <span>— features kept separate and testable, with unit and widget tests over the state layer and screens</span></li>
         </ul>
         <p style="margin:0 0 6px; font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)">Next up</p>
         <ul class="feat">
-          <li>Rule-based coach tips <span>— small, explainable suggestions from the same figures the screens already show</span></li>
+          <li>Gemini explanation layer <span>— the code keeps doing the maths, and AI explains each tip in plain language, with the rule-based text as a fallback</span></li>
         </ul>
         <div class="actions" style="margin-bottom:0">
           <a class="btn btn-primary" href="https://github.com/k-karthick-raja/ai-finance-coach" target="_blank" rel="noopener">View on GitHub ↗</a>
@@ -489,6 +490,13 @@
               <img src="images/coach-planner.png" alt="AI Finance Coach EMI and bill planner showing loan sliders and a monthly EMI of 10,871 rupees on demo data" loading="lazy" onerror="this.remove()">
             </div>
             <figcaption>EMI &amp; bill planner</figcaption>
+          </figure>
+          <figure class="shot">
+            <div class="shot-media">
+              <span class="shot-slot">Screenshot<code>images/coach-tips.png</code></span>
+              <img src="images/coach-tips.png" alt="AI Finance Coach tips screen showing a tip to keep money aside for upcoming bills, with the figures behind it, on demo data" loading="lazy" onerror="this.remove()">
+            </div>
+            <figcaption>Coach tips</figcaption>
           </figure>
         </div>
         <p class="shots-note">Demo data only — no real bank connections.</p>
